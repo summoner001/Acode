@@ -944,5 +944,16 @@
 	"settings-info-app-cursor-controller": "Egy mutatópálcát jelenít meg a „Gyorseszközök” sorai között. Húzza a pálcát az ujjával a kurzor pontos mozgatásához; szöveg kijelöléséhez először tartsa nyomva.",
 	"settings-info-app-cursor-controller-haptics": "Minden alkalommal rezgést kelt, amikor elmozdul a kurzor. Követi a „Rezgés koppintáskor” és a rendszer érintési visszajelzési beállítását is.",
 	"show welcome on startup": "Üdvözlőképernyő megjelenítése indításkor",
-	"settings applied": "Beállítások alkalmazva"
+	"settings applied": "Beállítások alkalmazva",
+	"settings-info-main-pro": "További alkalmazástémák és a Pro alkalmazásikon feloldása.",
+	"pro get": "Acode Pro beszerzése",
+	"pro one time": "Egyszeri fizetés. Nincs havidíj.",
+	"pro price unknown": "Az árat a fizetés előtt látni fogja.",
+	"pro theme included": "A(z) {theme} téma benne van az Acode Pro csomagban.",
+	"pro benefit themes": "{count} további alkalmazástéma, valamint saját egyéni téma hozzáadási lehetőség",
+	"pro benefit icon": "Az Acode Pro alkalmazásikon, és az összes többi ikon hirdetések nélkül",
+	"pro benefit open source": "Támogassa a nyílt forráskódú Acode projektet",
+	"prompt discover views consent message": "Az Acode számolhatja, hogy a „További alkalmazások felfedezése” menüben mely elemeket tekintette meg. Csak napi összesítéseket őriz meg eszköztípus és operációs rendszer szerint, felhasználói vagy eszközazonosító nélkül. Engedélyezi ezt?",
+	"count discover views": "„További alkalmazások felfedezése” menüben megtekintett elemek számolása",
+	"settings-info-app-count-discover-views": "„További alkalmazások felfedezése” menüben megtekintett elemek számának jelentése. Csak napi összesítéseket őriz meg eszköztípus és operációs rendszer szerint, felhasználói vagy eszközazonosító nélkül."
 }
