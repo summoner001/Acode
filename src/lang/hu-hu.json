@@ -35,7 +35,7 @@
 	"file is not supported": "A fájl nem támogatott",
 	"file not supported": "Ez a fájltípus nem támogatott.",
 	"file too large": "A fájl túl nagy a kezeléshez. A megengedett legnagyobb fájlméret: {size}",
-	"open large file": "A(z) {name} mérete: {size}. A fájl megnyitása lelassíthatja az Acode-ot, vagy megtelhet a memória. Ennek a figyelmeztetésnek a megjelenését a Beállítások – Szerkesztőbeállítások menüpontban módosíthatja.",
+	"open large file": "A(z) {name} mérete: {size}. A fájl megnyitása lelassíthatja az Acode-ot, vagy megtelhet a memória. Ennek a figyelmeztetésnek a megjelenését a Beállítások > Szerkesztőbeállítások menüpontban módosíthatja.",
 	"open anyway": "Megnyitás mégis",
 	"max file size": "Megengedett legnagyobb fájlméret (MB)",
 	"settings-info-editor-max-file-size": "Rákérdezés az ennél nagyobb fájlok megnyitása előtt (1–100 MB). A nagyon nagy fájlok lelassíthatják a szerkesztőt.",
